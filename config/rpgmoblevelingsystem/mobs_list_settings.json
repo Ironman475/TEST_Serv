@@ -1,0 +1,34 @@
+{
+  "banned": [
+    "minecraft:dolphin",
+    "minecraft:bat",
+    "minecraft:pufferfish",
+    "minecraft:salmon",
+    "minecraft:cod"
+  ],
+  "death_messages": false,
+  "locked_mobs": [
+    "100/minecraft:ender_dragon",
+    "100/minecraft:wither",
+    "80/minecraft:warden",
+    "70/minecraft:elder_guardian",
+    "60/bosses_of_mass_destruction:night_lich",
+    "65/bosses_of_mass_destruction:obsidilith",
+    "65/bosses_of_mass_destruction:nether_gauntlet",
+    "55/bosses_of_mass_destruction:void_blossom",
+    "50/botania:gaia_guardian",
+    "65/botania:gaia_guardian_2",
+    "80/extrabotany:gaia3",
+    "60/aquamirae:captain_cornelia",
+    "40/aquamirae:mother_of_the_maze",
+    "45/alexsmobs:void_worm",
+    "40/alexsmobs:warped_mosco",
+    "35/alexsmobs:bone_serpent",
+    "35/alexsmobs:laviathan",
+    "50/darkbosses:dark_boss"
+  ],
+  "can_be_ascendant": [
+    "minecraft:zombie",
+    "minecraft:skeleton"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "attributes_list": [
+    "[attribute]minecraft:generic.max_health[attributeEnd][value]2.0[valueEnd][max]1000[maxEnd]",
+    "[attribute]minecraft:generic.movement_speed[attributeEnd][value]0.0015[valueEnd][max]0.15[maxEnd]",
+    "[attribute]minecraft:generic.armor[attributeEnd][value]0.1[valueEnd][max]20[maxEnd]",
+    "[attribute]minecraft:generic.attack_damage[attributeEnd][value]0.3[valueEnd][max]50[maxEnd]"
+  ]
+}

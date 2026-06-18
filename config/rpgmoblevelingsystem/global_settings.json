@@ -1,0 +1,13 @@
+{
+  "ascendant_loot_table": "minecraft:chests/end_city_treasure",
+  "ascendant_effects_min_level": 50.0,
+  "ascendant_effects_chance": 0.5,
+  "random_effects": true,
+  "use_legacy_hud": true,
+  "hide_hud_for": [
+    ""
+  ],
+  "overlay_x_offset": 0.0,
+  "overlay_y_offset": 0.45,
+  "overlay_z_offset": 0.0
+}

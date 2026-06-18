@@ -1,0 +1,14 @@
+{
+  "waila:core": true,
+  "waila:vanilla": true,
+  "waila:harvest": true,
+  "waila:extra": true,
+  "waila:fabric": true,
+  "waila:test": false,
+  "waila:team_reborn_energy": true,
+  "balm:wthit": true,
+  "waystones:plugin": true,
+  "waystones:wthit": true,
+  "revelationary:plugin": true,
+  "betternether:plugin": true
+}
